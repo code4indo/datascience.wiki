@@ -2,6 +2,10 @@
 
 dengan banyak melakukan eksplorasi dan menelusuri data set dan model machine learning akan memberikan pengetahuan dan pengalaman mendalam terkait dengan real project data science dan ML Project
 
+materi ini didapat pada course
+**Tools for data science > week 1 > reading: Explorer Data Sets and Models **
+
+
 referensi 
 
 http://ml-exchange.org/models
