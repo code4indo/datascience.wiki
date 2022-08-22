@@ -1,2 +1,2 @@
-https://codepen.io/trending
-https://labs.cognitiveclass.ai/tools/jupyterlab/
+https://codepen.io/trending  
+https://labs.cognitiveclass.ai/tools/jupyterlab/  
