@@ -8,5 +8,5 @@ materi ini didapat pada course
 
 referensi 
 
-http://ml-exchange.org/models
+http://ml-exchange.org/models  
 https://developer.ibm.com/exchanges/data/
