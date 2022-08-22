@@ -5,3 +5,4 @@ dengan banyak melakukan eksplorasi dan menelusuri data set dan model machine lea
 referensi 
 
 http://ml-exchange.org/models
+https://developer.ibm.com/exchanges/data/
