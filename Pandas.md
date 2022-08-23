@@ -6,5 +6,5 @@ Tutorial Dasar penggunaan Pandas dapat dipelajari di link berikut:
 https://www.w3schools.com/python/pandas/pandas_cleaning.asp
 
 
-### Belajar Pandasa di Kaggle 
+### Belajar Pandas di Kaggle 
 https://www.kaggle.com/learn/pandas
