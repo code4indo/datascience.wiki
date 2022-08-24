@@ -6,6 +6,11 @@ Tutorial Dasar penggunaan Pandas dapat dipelajari di link berikut:
 https://www.w3schools.com/python/pandas/pandas_cleaning.asp
 
 
+
+### Analisis data
+perintah yang sering digunakan untuk melihat data pada dataframe / table pada pandas adalah perintah df.head(), secara default perintah head() akan menampilkan 5 baris pertama, dan kita bisa menampilkan sesuai dengan kebutuhan dengan memberikan nilai pada perintah head() 
+
+
 ### Belajar Pandas di Kaggle 
 https://www.kaggle.com/learn/pandas
 
