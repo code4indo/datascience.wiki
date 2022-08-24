@@ -16,4 +16,6 @@ https://www.kaggle.com/learn/pandas
 
 
 ### Dokumentasi Official Pandas
+
+untuk mengetahui perintah pada dataframe seperti .info head() dapat dilihat pada link referensi dibawah ini 
 https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.head.html
