@@ -1,0 +1,1 @@
+https://www.knime.com/certification-program?utm_source=medium&utm_medium=organic&utm_term=&utm_content=&utm_campaign=com_journal
