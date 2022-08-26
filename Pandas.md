@@ -19,3 +19,6 @@ https://www.kaggle.com/learn/pandas
 
 untuk mengetahui perintah pada dataframe seperti .info head() dapat dilihat pada link referensi dibawah ini 
 https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.head.html
+
+### export from DataFrame to cvs
+https://towardsdatascience.com/how-to-export-pandas-dataframe-to-csv-2038e43d9c03
