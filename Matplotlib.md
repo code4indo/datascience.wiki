@@ -1,4 +1,4 @@
-Jenis-jenis digram yang dapat digunakan adalah:
+Jenis-jenis digram yang dapat digunakan pada lib matplotlib adalah:
 
 ‘bar’ or ‘barh’ for bar plots  
 ‘hist’ for histogram  
