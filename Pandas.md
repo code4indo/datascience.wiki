@@ -32,3 +32,6 @@ https://sparkbyexamples.com/pandas/pandas-replace-by-examples/
 df['eventTypes'] = df['eventTypes'].replace('Creation | Creation | Creation', 'Creation')
 print(df.to_string())
 ```
+
+### tutorial pandas dan python lengkap
+https://www.codegrepper.com/code-examples/python/get+column+names+and+and+index+in+Pandas+dataframe
